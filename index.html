@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Коммерческие веб-инструменты для B2B — Калькуляторы, Оптовые каталоги, SEO + GEO</title>
+  <meta name="description" content="Разработка мобильных калькуляторов, оптовых B2B-каталогов из Excel и кабинетов для селлеров WB/Ozon под ключ в Беларуси и России. Базовая SEO + GEO-настройка под Яндекс Нейро и ChatGPT." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://sellbystar1.github.io/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Коммерческие веб-инструменты для бизнеса — Калькуляторы и B2B-каталоги под ключ" />
+  <meta property="og:description" content="Сначала показываем рабочее демо на ваших ценах, затем запускаем за 2–7 дней. Оплата 50/50 по договору (BYN / RUB)." />
+  <meta property="og:url" content="https://sellbystar1.github.io/" />
+  <meta property="og:locale" content="ru_BY" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "name": "Коммерческие веб-инструменты B2B (ООО «ТЕРРА ХЕЛИКС»)",
+        "url": "https://sellbystar1.github.io/",
+        "telephone": "+375-29-811-28-02",
+        "priceRange": "1200-3900 BYN",
+        "areaServed": ["BY", "RU"],
+        "description": "Разработка визуальных онлайн-калькуляторов, мобильных B2B-каталогов из Excel, кабинетов расчёта маржи WB/Ozon и технической SEO + GEO-подготовки под ИИ-поиск.",
+        "sameAs": [
+          "https://t.me/sellerart"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Сколько стоит разработка онлайн-калькулятора или оптового каталога?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Базовый визуальный калькулятор стоит 1 200 BYN (38 000 RUB), оптимальный инструмент с SEO и GEO-подготовкой — 2 200 BYN (70 000 RUB), оптовый B2B-каталог из Excel — 1 600 BYN (51 000 RUB), комплекс Опт + WB/Ozon — 2 800 BYN (89 000 RUB)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Как проходит запуск и оплата?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Сначала собирается рабочее демо на реальных ценах клиента для проверки с телефона. После согласования заключается официальный договор (безнал в BYN или RUB): 50% предоплата, 50% после переноса на домен клиента и подписания акта."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Что даёт настройка SEO + GEO для бизнеса?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Техническая разметка Schema.org (JSON-LD), файл llms.txt, robots.txt и открытые таблицы тарифов позволяют Яндексу, Google, Яндекс Нейро, ChatGPT Search и Perplexity считывать ваши цены и рекомендовать ваш инструмент клиентам."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --navy: #0f172a;
+      --navy-2: #1e293b;
+      --slate: #334155;
+      --muted: #64748b;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-dark: #115e59;
+      --accent-soft: #f0fdfa;
+      --badge-bg: #ccfbf1;
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--navy);
+      line-height: 1.55;
+    }
+
+    .topbar {
+      background: var(--navy);
+      color: #cbd5e1;
+      font-size: 13px;
+      padding: 10px 16px;
+    }
+    .topbar-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .topbar a { color: #5eead4; text-decoration: none; font-weight: 600; }
+
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #134e4a 100%);
+      color: #fff;
+      padding: 56px 16px 64px;
+    }
+    .hero-inner {
+      max-width: 1080px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .pill {
+      display: inline-block;
+      background: rgba(94, 234, 212, 0.16);
+      color: #5eead4;
+      border: 1px solid rgba(94, 234, 212, 0.35);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .hero h1 {
+      margin: 0 0 16px;
+      font-size: clamp(26px, 4vw, 40px);
+      line-height: 1.18;
+      font-weight: 800;
+    }
+    .hero p {
+      margin: 0 0 24px;
+      font-size: 16.5px;
+      color: #e2e8f0;
+      max-width: 600px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s, background 0.15s;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: #14b8a6; color: #042f2e; }
+    .btn-primary:hover { background: #2dd4bf; }
+    .btn-outline { background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.28); }
+    .btn-outline:hover { background: rgba(255,255,255,0.18); }
+
+    .hero-box {
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: var(--radius);
+      padding: 22px;
+      backdrop-filter: blur(8px);
+    }
+    .hero-box h3 { margin: 0 0 12px; font-size: 16px; color: #5eead4; }
+    .hero-list { list-style: none; padding: 0; margin: 0; font-size: 14px; color: #e2e8f0; }
+    .hero-list li { padding: 7px 0; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .hero-list li:last-child { border-bottom: none; }
+
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 44px 16px; }
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .sec-head h2 { margin: 0; font-size: 26px; font-weight: 800; color: var(--navy); }
+    .sec-head p { margin: 6px 0 0; color: var(--muted); font-size: 15px; }
+
+    .cur-toggle {
+      display: inline-flex;
+      background: #e2e8f0;
+      padding: 4px;
+      border-radius: 10px;
+      gap: 4px;
+    }
+    .cur-btn {
+      border: none;
+      background: transparent;
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 13.5px;
+      cursor: pointer;
+      color: var(--slate);
+    }
+    .cur-btn.active { background: #fff; color: var(--accent-dark); box-shadow: 0 1px 4px rgba(15,23,42,0.12); }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+    .card.featured {
+      border: 2px solid var(--accent);
+      background: linear-gradient(180deg, #f0fdfa 0%, #ffffff 35%);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      color: var(--accent-dark);
+      margin-bottom: 12px;
+      width: fit-content;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 19px; color: var(--navy); }
+    .card p { margin: 0 0 14px; font-size: 14.5px; color: var(--slate); }
+    .check-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 18px;
+      font-size: 13.8px;
+      color: var(--slate);
+    }
+    .check-list li { margin-bottom: 7px; padding-left: 20px; position: relative; }
+    .check-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 800;
+    }
+    .demo-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+    .btn-dark { background: var(--navy); color: #fff; font-size: 14px; padding: 11px 16px; }
+    .btn-dark:hover { background: var(--navy-2); }
+    .btn-soft { background: var(--accent-soft); color: var(--accent-dark); border: 1px solid #99f6e4; font-size: 14px; padding: 11px 16px; }
+
+    .price-val { font-size: 28px; font-weight: 800; color: var(--navy); margin: 4px 0; }
+    .price-term { font-size: 13px; color: var(--muted); font-weight: 600; margin-bottom: 14px; }
+
+    .geo-box {
+      background: var(--navy);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .geo-box h2 { margin: 0 0 10px; font-size: 23px; color: #5eead4; }
+    .geo-box p { margin: 0 0 12px; font-size: 14.5px; color: #e2e8f0; }
+    .geo-code {
+      background: #020617;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 16px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      color: #99f6e4;
+      line-height: 1.6;
+    }
+
+    .steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .step-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .step-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 800;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+    .step-item h4 { margin: 0 0 6px; font-size: 15px; }
+    .step-item p { margin: 0; font-size: 13.5px; color: var(--muted); }
+
+    .table-wrap { overflow-x: auto; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; text-align: left; }
+    th { background: #f1f5f9; padding: 12px 14px; border-bottom: 2px solid #cbd5e1; color: var(--navy); }
+    td { padding: 11px 14px; border-bottom: 1px solid var(--border); color: var(--slate); }
+    tr:last-child td { border-bottom: none; }
+
+    details {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px 16px;
+      margin-bottom: 10px;
+    }
+    summary { font-weight: 700; font-size: 15px; cursor: pointer; }
+    details p { margin: 8px 0 0; font-size: 14px; color: var(--slate); }
+
+    .cta-panel {
+      background: var(--accent-soft);
+      border: 2px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .cta-panel h2 { margin: 0 0 6px; font-size: 22px; }
+    .cta-panel p { margin: 0; font-size: 14.5px; color: var(--slate); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 16px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 880px) {
+      .hero-inner, .grid-2, .grid-3, .geo-box { grid-template-columns: 1fr; }
+      .steps-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 520px) {
+      .steps-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span>Беларусь и Россия • Работаем по договору (безнал BYN / RUB)</span>
+      <span>Telegram: <a href="https://t.me/sellerart" target="_blank" rel="noopener">@sellerart</a> • Тел / Viber: <a href="tel:+375298112802">+375 (29) 811-28-02</a></span>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="pill">B2B веб-инструменты под ключ за 2–7 дней</div>
+        <h1>Калькуляторы, оптовые каталоги и витрины, которые реально приносят заявки с телефона</h1>
+        <p>Переводим тяжёлые Excel-прайсы и сложные услуги в быстрые мобильные инструменты с отправкой заявок в Telegram и технической подготовкой под ИИ-поиск (SEO + GEO).</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#demos">Смотреть живые демо ↓</a>
+          <a class="btn btn-outline" href="https://t.me/sellerart" target="_blank" rel="noopener">Заказать бесплатное демо в Telegram</a>
+        </div>
+      </div>
+
+      <div class="hero-box">
+        <h3>Почему бизнес выбирает этот формат</h3>
+        <ul class="hero-list">
+          <li><strong>Сначала живой прототип:</strong> проверяете на своих ценах с телефона до оплаты</li>
+          <li><strong>Без студийных накруток:</strong> запуск за 2–7 дней, понятные фикс-цены</li>
+          <li><strong>Готово под ИИ-поиск:</strong> Schema.org, llms.txt и таблицы для Яндекс Нейро и ChatGPT</li>
+          <li><strong>Оплата 50 / 50:</strong> договор и акт, 2 круга правок и 30 дней гарантии</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Живые демо -->
+  <section class="wrap" id="demos">
+    <div class="sec-head">
+      <div>
+        <h2>Живые рабочие прототипы (проверьте с телефона)</h2>
+        <p>Не макеты в презентации — откройте прямо сейчас и покликайте расчёты.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <article class="card featured">
+        <div>
+          <span class="tag">Услуги / Стройка / Монтаж • SEO + GEO</span>
+          <h3>Визуальный калькулятор натяжных потолков (Минск 2026)</h3>
+          <p>Полноценный коммерческий расчётчик с реальными фото полотен и профилей, автоматической скидкой за объём и выбором канала связи (Viber, Telegram, звонок).</p>
+          <ul class="check-list">
+            <li>Реальные фото материалов вместо абстрактных иконок</li>
+            <li>Липкая мобильная смета + авторасчёт скидки 5% / 10%</li>
+            <li>Внедрён полный SEO + GEO пакет (JSON-LD, таблица цен, FAQ, llms.txt)</li>
+          </ul>
+        </div>
+        <div class="demo-links">
+          <a class="btn btn-dark" href="https://sellbystar1.github.io/potolki-minsk/" target="_blank" rel="noopener">Открыть калькулятор ↗</a>
+          <a class="btn btn-soft" href="https://sellbystar1.github.io/potolki-minsk/llms.txt" target="_blank" rel="noopener">Паспорт ИИ (llms.txt)</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="tag">Опт / Склады / Селлеры WB и Ozon</span>
+          <h3>B2B-каталог BenzoStar + конструктор ремкомплектов WB</h3>
+          <p>Реальный оптовый прайс запчастей (1 155 позиций) перенесён из тяжёлого Excel 50 МБ в лёгкий мобильный веб-каталог весом 194 КБ со сборкой корзины для склада.</p>
+          <ul class="check-list">
+            <li>Открывается с телефона за 1 секунду (194 КБ вместо 50 МБ)</li>
+            <li>Мгновенный поиск по моделям и скрытая валютная база на сервере</li>
+            <li>Вкладка расчёта маржи и ремкомплектов для Wildberries / Ozon</li>
+          </ul>
+        </div>
+        <div class="demo-links">
+          <a class="btn btn-dark" href="https://sellbystar1.github.io/benzostar/" target="_blank" rel="noopener">Открыть B2B-портал ↗</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Тарифы -->
+  <section class="wrap" id="pricing" style="padding-top: 8px;">
+    <div class="sec-head">
+      <div>
+        <h2>Прейскурант и сроки запуска (2026)</h2>
+        <p>Фиксированная стоимость без скрытых платежей. Переключите валюту для РБ или РФ.</p>
+      </div>
+      <div class="cur-toggle" role="group" aria-label="Выбор валюты">
+        <button type="button" class="cur-btn active" data-cur="BYN">Беларусь (BYN)</button>
+        <button type="button" class="cur-btn" data-cur="RUB">Россия (₽)</button>
+      </div>
+    </div>
+
+    <div class="grid-3">
+      <div class="card">
+        <div>
+          <span class="tag">Быстрый старт</span>
+          <h3>Базовый калькулятор / витрина</h3>
+          <div class="price-val" data-byn="1 200 BYN" data-rub="38 000 ₽">1 200 BYN</div>
+          <div class="price-term">Срок: 2–3 рабочих дня</div>
+          <ul class="check-list">
+            <li>Мобильный калькулятор под ваш прайс и бренд</li>
+            <li>Выбор мессенджера (Viber / Telegram / звонок)</li>
+            <li>Мгновенная отправка заявок в Telegram</li>
+            <li>Установка на ваш домен</li>
+          </ul>
+        </div>
+        <a class="btn btn-soft" href="https://t.me/sellerart" target="_blank" rel="noopener">Запросить демо</a>
+      </div>
+
+      <div class="card featured">
+        <div>
+          <span class="tag">Хит продаж • SEO + GEO включено</span>
+          <h3>Оптимальный «Рабочий инструмент»</h3>
+          <div class="price-val" data-byn="2 200 BYN" data-rub="70 000 ₽">2 200 BYN</div>
+          <div class="price-term">Срок: 4–6 рабочих дней</div>
+          <ul class="check-list">
+            <li>Всё из Базового + реальные фото и пресеты</li>
+            <li>Автоматические скидки за объём / рассрочка</li>
+            <li>Выгрузка заявок в Google Таблицу / базовую CRM</li>
+            <li>Яндекс Метрика + полный пакет SEO + GEO</li>
+          </ul>
+        </div>
+        <a class="btn btn-dark" href="https://t.me/sellerart" target="_blank" rel="noopener">Запустить с демо</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="tag">Опт и маркетплейсы</span>
+          <h3>Оптовый каталог из Excel / WB</h3>
+          <div class="price-val" data-byn="1 600 – 2 800 BYN" data-rub="51 000 – 89 000 ₽">1 600 – 2 800 BYN</div>
+          <div class="price-term">Срок: 3–10 рабочих дней</div>
+          <ul class="check-list">
+            <li>«Опт без тяжёлого Excel»: 1 600 BYN / 51 000 ₽</li>
+            <li>Кабинет маржи WB/Ozon: 1 400 BYN / 45 000 ₽</li>
+            <li>Комплекс «Опт + WB/Ozon»: 2 800 BYN / 89 000 ₽</li>
+            <li>Обновление всех цен одной цифрой курса</li>
+          </ul>
+        </div>
+        <a class="btn btn-soft" href="https://t.me/sellerart" target="_blank" rel="noopener">Обсудить прайс</a>
+      </div>
+    </div>
+
+    <div class="table-wrap" style="margin-top: 22px;">
+      <table>
+        <thead>
+          <tr>
+            <th>Дополнительные решения и опции</th>
+            <th>Срок</th>
+            <th>Беларусь (BYN)</th>
+            <th>Россия (RUB)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Под ключ «Бизнес-система»</strong> (Telegram-бот, автогенерация PDF-смет, CRM, SEO + GEO)</td>
+            <td>7–14 дней</td>
+            <td><strong>3 900 BYN</strong></td>
+            <td><strong>125 000 ₽</strong></td>
+          </tr>
+          <tr>
+            <td><strong>QR-перехватчик негатива</strong> для вкладышей в упаковку Wildberries / Ozon</td>
+            <td>2–3 дня</td>
+            <td><strong>650 BYN</strong></td>
+            <td><strong>21 000 ₽</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Пакет SEO + GEO</strong> к тарифу Базовый (Schema.org, llms.txt, robots.txt, таблица цен)</td>
+            <td>1 день</td>
+            <td><strong>+400 BYN</strong></td>
+            <td><strong>+13 000 ₽</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Разовая SEO + GEO-упаковка готового сайта</strong> (3–5 ключевых страниц)</td>
+            <td>2–4 дня</td>
+            <td><strong>900 BYN</strong></td>
+            <td><strong>29 000 ₽</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Техническая поддержка (по желанию):</strong> «Стабильность» / «Рабочий»</td>
+            <td>Ежемесячно</td>
+            <td><strong>250 / 450 BYN</strong></td>
+            <td><strong>8 500 / 15 000 ₽</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SEO + GEO блок -->
+  <section class="wrap" style="padding-top: 0;">
+    <div class="geo-box">
+      <div>
+        <h2>SEO + GEO: ваш калькулятор виден не только людям, но и нейросетям</h2>
+        <p>95% обычных калькуляторов прячут цены внутри JavaScript — роботы Яндекс Нейро, ChatGPT Search и Perplexity видят их пустыми.</p>
+        <p>Мы вшиваем открытую HTML-таблицу тарифов, микроразметку Schema.org (<code>WebApplication</code>, <code>LocalBusiness</code>, <code>FAQPage</code>), <code>robots.txt</code> и паспорт <code>llms.txt</code> — чтобы ИИ считывал ваши условия и рекомендовал ваш сайт клиентам.</p>
+      </div>
+      <div class="geo-code">
+        // Что читает ИИ за 0.2 сек:<br />
+        ✓ /robots.txt → Allow OAI-SearchBot, YandexBot<br />
+        ✓ /llms.txt → Город, цены, условия, контакты<br />
+        ✓ JSON-LD → WebApplication + FAQPage<br />
+        ✓ HTML Table → Тарифы в открытом коде
+      </div>
+    </div>
+  </section>
+
+  <!-- Как работаем -->
+  <section class="wrap" style="padding-top: 0;">
+    <div class="sec-head">
+      <div>
+        <h2>Простой запуск за 4 шага</h2>
+        <p>Никаких пустых брифов на 30 вопросов — идём от ваших реальных цен.</p>
+      </div>
+    </div>
+    <div class="steps-grid">
+      <div class="step-item">
+        <div class="step-num">1</div>
+        <h4>Присылаете прайс</h4>
+        <p>Скидываете текущий сайт, Excel или пару фото работ в Telegram.</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">2</div>
+        <h4>Проверяете демо</h4>
+        <p>Собираем рабочий черновик на ваших цифрах — тестируете с телефона.</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">3</div>
+        <h4>Договор и 50%</h4>
+        <p>Фиксируем задачу, переносим на ваш домен и подключаем заявки в Telegram.</p>
+      </div>
+      <div class="step-item">
+        <div class="step-num">4</div>
+        <h4>Приёмка и гарантия</h4>
+        <p>До 2 кругов правок, акт выполненных работ, вторые 50% и 30 дней гарантии.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="wrap" style="padding-top: 0;">
+    <div class="sec-head">
+      <div>
+        <h2>Частые вопросы</h2>
+      </div>
+    </div>
+    <details>
+      <summary>Обязательно ли платить ежемесячную абонплату?</summary>
+      <p>Нет. Статичные калькуляторы и каталоги работают на вашем хостинге автономно без обязательных ежемесячных платежей. Поддержка (250–450 BYN/мес) нужна только при наличии Telegram-ботов на сервере или регулярном обновлении прайсов.</p>
+    </details>
+    <details>
+      <summary>Через сколько начинает работать SEO + GEO-подготовка?</summary>
+      <p>Техническая база внедряется сразу в день запуска. Индексация обновлённых страниц в Яндексе, Google и ответах нейросетей занимает в среднем 2–4 недели после размещения на вашем основном домене и добавления в Яндекс Вебмастер / Google Search Console.</p>
+    </details>
+    <details>
+      <summary>Есть ли партнёрская программа для агентств, директологов и консультантов?</summary>
+      <p>Да. Выплачиваем 15% за тёплое знакомство с собственником бизнеса или 20% при активном партнёрстве (продажа в составе вашего пакета) — перевод в день поступления оплаты от клиента.</p>
+    </details>
+  </section>
+
+  <!-- Финальный CTA -->
+  <section class="wrap" style="padding-top: 0;">
+    <div class="cta-panel">
+      <div>
+        <h2>Нужен такой инструмент под ваш бизнес?</h2>
+        <p>Пришлите ссылку на ваш сайт или Excel-прайс — покажем, где теряются заявки, и соберём демо-прототип.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-dark" href="https://t.me/sellerart" target="_blank" rel="noopener">Написать в Telegram (@sellerart)</a>
+        <a class="btn btn-soft" href="tel:+375298112802">📞 +375 (29) 811-28-02</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Коммерческие веб-инструменты для B2B • ООО «ТЕРРА ХЕЛИКС» • Беларусь / Россия
+  </footer>
+
+  <script>
+    document.querySelectorAll('.cur-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.cur-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const cur = btn.dataset.cur;
+        document.querySelectorAll('.price-val').forEach(el => {
+          el.textContent = cur === 'RUB' ? el.dataset.rub : el.dataset.byn;
+        });
+      });
+    });
+  </script>
+</body>
+</html>
