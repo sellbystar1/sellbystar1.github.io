@@ -1,0 +1,34 @@
+# Разрешаем полную индексацию для классических поисковиков и ИИ-ботов
+# Паспорт сайта для нейросетей: https://sellbystar1.github.io/llms.txt
+
+User-agent: *
+Allow: /
+
+# Поисковые системы
+User-agent: Yandex
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+# ИИ-поисковики и языковые модели (GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
